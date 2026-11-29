@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Results and Weekly Timetable</title>
+  <meta name="description" content="Semantic HTML data tables displaying student assessment scores and a weekly class timetable.">
+</head>
+<body>
+  <header>
+    <h1>Academic Records and Schedule</h1>
+  </header>
+
+  <main>
+    <section>
+      <h2>Student Assessment Results</h2>
+      <table>
+        <caption>Module 02 Web Development Student Results</caption>
+        <thead>
+          <tr>
+            <th scope="col">Student</th>
+            <th scope="col">HTML</th>
+            <th scope="col">CSS</th>
+            <th scope="col">JavaScript</th>
+            <th scope="col">Total</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Ada</th>
+            <td>82</td>
+            <td>71</td>
+            <td>69</td>
+            <td>222</td>
+          </tr>
+          <tr>
+            <th scope="row">Musa</th>
+            <td>75</td>
+            <td>81</td>
+            <td>74</td>
+            <td>230</td>
+          </tr>
+          <tr>
+            <th scope="row">Grace</th>
+            <td>91</td>
+            <td>88</td>
+            <td>80</td>
+            <td>259</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <th scope="row">Class Average</th>
+            <td>82.7</td>
+            <td>80.0</td>
+            <td>74.3</td>
+            <td>237.0</td>
+          </tr>
+        </tfoot>
+      </table>
+    </section>
+
+    <section>
+      <h2>Weekly Class Timetable</h2>
+      <table>
+        <caption>Web Development Cohort Weekly Class Schedule</caption>
+        <thead>
+          <tr>
+            <th scope="col">Time</th>
+            <th scope="col">Monday</th>
+            <th scope="col">Tuesday</th>
+            <th scope="col">Wednesday</th>
+            <th scope="col">Thursday</th>
+            <th scope="col">Friday</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">09:00 – 10:30</th>
+            <td>HTML Foundations</td>
+            <td>CSS Layout</td>
+            <td>HTML Semantics</td>
+            <td>JavaScript Basics</td>
+            <td>Code Review</td>
+          </tr>
+          <tr>
+            <th scope="row">10:30 – 11:00</th>
+            <td colspan="5">Mid-Morning Break</td>
+          </tr>
+          <tr>
+            <th scope="row">11:00 – 12:30</th>
+            <td>Git &amp; Terminal</td>
+            <td>Accessibility Lab</td>
+            <td>Forms &amp; Tables</td>
+            <td>DOM Practice</td>
+            <td>Project Workshop</td>
+          </tr>
+          <tr>
+            <th scope="row">13:30 – 15:00</th>
+            <td>Independent Study</td>
+            <td>Peer Debugging</td>
+            <td>W3C Validation</td>
+            <td>API Concepts</td>
+            <td>Weekly Assessment</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="6">Note: All sessions run on West Africa Time (WAT) and include a 15-minute Q&amp;A at the end.</td>
+          </tr>
+        </tfoot>
+      </table>
+    </section>
+  </main>
+</body>
+</html>
